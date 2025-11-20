@@ -1,0 +1,53 @@
+.container{
+    width:100%;
+    height:100%;
+    display :flex;
+    align-items:center;
+    flex-direction: column;
+    justify-content: center;
+    gap :10px;
+    
+
+}
+.card{
+    width: 400px;
+    height: 500px;
+    border:1px solid black;
+    display: flex;
+    align-items:center;
+    flex-direction: column;
+    justify-content: center;
+    gap:10px;
+    border-radius: 10px;
+
+
+}
+.birinci{
+    display: flex;
+    gap: 140px;
+  
+}
+.ikinci{
+    display:flex;
+    gap:100px;
+   
+}
+.reng{
+    
+    background-color: rgb(117, 197, 26) ;
+    width: 400px;
+    height: 1200px;
+      border-bottom-left-radius: 10px;
+      border-bottom-right-radius: 10px;
+   
+}
+
+.image{
+    width:100%;
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+
+}
+.soz{
+    color:red;
+}
